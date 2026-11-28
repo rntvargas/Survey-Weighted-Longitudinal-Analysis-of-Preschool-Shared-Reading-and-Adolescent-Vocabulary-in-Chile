@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated paper and this software repository."
+title: "Survey-Weighted Longitudinal Analysis of Preschool Shared Reading and Adolescent Vocabulary in Chile"
+type: software
+version: "2027.1"
+date-released: 2026-11-28
+authors:
+  - family-names: Quispe-Vargas
+    given-names: Renato
+    orcid: "https://orcid.org/0009-0005-2367-7852"
+  - family-names: Yana-Yucra
+    given-names: Ana Madeley
+  - family-names: Vilca-Solorzano
+    given-names: Richar Andre
+    orcid: "https://orcid.org/0009-0003-2385-5263"
+  - family-names: Yana-Yucra
+    given-names: Dina Maribel
+    orcid: "https://orcid.org/0009-0003-6218-2735"
+keywords:
+  - ELPI
+  - Chile
+  - longitudinal analysis
+  - survey weights
+  - shared reading
+  - vocabulary
+  - reproducible research
+repository-code: "https://github.com/rntvargas/Survey-Weighted-Longitudinal-Analysis-of-Preschool-Shared-Reading-and-Adolescent-Vocabulary-in-Chile"
+abstract: "Research code and aggregate outputs for a four-wave survey-weighted analysis of preschool shared reading and adolescent vocabulary in Chile, with a separate leave-one-region-out prediction analysis."

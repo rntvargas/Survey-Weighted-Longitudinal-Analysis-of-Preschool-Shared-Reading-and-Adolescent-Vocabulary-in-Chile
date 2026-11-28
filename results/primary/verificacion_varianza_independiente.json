@@ -1,0 +1,35 @@
+{
+  "n_marco": 7012,
+  "n_dominio": 5016,
+  "estratos": 116,
+  "estratos_unitarios_fuera_dominio": [
+    67.0
+  ],
+  "comprobaciones": [
+    {
+      "termino": "lectura2",
+      "se_numpy": 0.5589332700684755,
+      "se_survey": 0.558933270068479,
+      "diferencia_absoluta": 3.552713678800501e-15
+    },
+    {
+      "termino": "lectura3",
+      "se_numpy": 0.7316615018664416,
+      "se_survey": 0.731661501866443,
+      "diferencia_absoluta": 1.3322676295501878e-15
+    },
+    {
+      "termino": "lectura4",
+      "se_numpy": 0.684373080084625,
+      "se_survey": 0.684373080084625,
+      "diferencia_absoluta": 0.0
+    },
+    {
+      "termino": "libros",
+      "se_numpy": 0.508548166801769,
+      "se_survey": 0.508548166801779,
+      "diferencia_absoluta": 9.992007221626409e-15
+    }
+  ],
+  "alcance": "Covarianza linealizada estratificada del M2 principal, sin FPC, con contribuciones cero fuera del dominio. No valida otras especificaciones ni todos los supuestos del dise\u00f1o."
+}

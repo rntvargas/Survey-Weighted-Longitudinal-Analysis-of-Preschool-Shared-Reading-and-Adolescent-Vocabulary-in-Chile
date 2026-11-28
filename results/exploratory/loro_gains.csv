@@ -1,0 +1,4 @@
+comparison,pooled_RMSE_gain,lo,hi,macro_RMSE_gain,macro_lo,macro_hi,regions_improved
+mean minus full,1.283,1.018,1.529,1.221,0.9,1.563,15
+mean minus basic,1.022,0.788,1.233,1.007,0.739,1.275,14
+basic minus full,0.261,0.179,0.34,0.214,0.089,0.323,11

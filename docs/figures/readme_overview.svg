@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">Overview of the survey-weighted associations and exploratory prediction</title>
+  <desc id="desc">A two-panel research overview showing adjusted TVIP differences for daily reading and visible books, and RMSE for three prediction models.</desc>
+  <rect width="1200" height="650" fill="#102a43"/>
+  <rect x="34" y="30" width="1132" height="590" rx="18" fill="#f7fafc"/>
+  <text x="72" y="82" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#102a43">Preschool shared reading and adolescent vocabulary</text>
+  <text x="72" y="116" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#486581">Aggregate results from the ELPI four-wave analysis; individual-level data are not redistributed</text>
+  <line x1="600" y1="150" x2="600" y2="550" stroke="#d9e2ec" stroke-width="2"/>
+  <text x="78" y="166" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#243b53">Adjusted differences in 2024 TVIP points</text>
+  <text x="78" y="193" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#627d98">Compared with the reference category; points and 95% CI</text>
+  <line x1="120" y1="500" x2="548" y2="500" stroke="#829ab1" stroke-width="1.5"/>
+  <line x1="120" y1="230" x2="120" y2="500" stroke="#829ab1" stroke-width="1.5"/>
+  <line x1="120" y1="365" x2="548" y2="365" stroke="#bcccdc" stroke-dasharray="5 5"/>
+  <text x="112" y="525" text-anchor="middle" font-family="Arial" font-size="13" fill="#486581">0</text>
+  <text x="219" y="525" text-anchor="middle" font-family="Arial" font-size="13" fill="#486581">1</text>
+  <text x="326" y="525" text-anchor="middle" font-family="Arial" font-size="13" fill="#486581">2</text>
+  <text x="433" y="525" text-anchor="middle" font-family="Arial" font-size="13" fill="#486581">3</text>
+  <text x="540" y="525" text-anchor="middle" font-family="Arial" font-size="13" fill="#486581">4</text>
+  <text x="82" y="285" font-family="Arial" font-size="16" font-weight="700" fill="#243b53">Daily reading</text>
+  <text x="82" y="425" font-family="Arial" font-size="16" font-weight="700" fill="#243b53">10+ visible books</text>
+  <line x1="251" y1="285" x2="548" y2="285" stroke="#176b78" stroke-width="4"/>
+  <circle cx="430" cy="285" r="8" fill="#176b78"/>
+  <line x1="272" y1="425" x2="484" y2="425" stroke="#c8553d" stroke-width="4"/>
+  <circle cx="358" cy="425" r="8" fill="#c8553d"/>
+  <text x="430" y="265" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#176b78">M2: 2.17</text>
+  <text x="358" y="405" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#c8553d">M2: 0.94</text>
+  <text x="78" y="570" font-family="Arial" font-size="13" fill="#627d98">M2 adjusts for preschool TVIP and other covariates.</text>
+  <text x="640" y="166" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#243b53">Exploratory prediction</text>
+  <text x="640" y="193" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#627d98">Leave-one-region-out pooled RMSE; lower is better</text>
+  <line x1="705" y1="500" x2="1110" y2="500" stroke="#829ab1" stroke-width="1.5"/>
+  <line x1="705" y1="230" x2="705" y2="500" stroke="#829ab1" stroke-width="1.5"/>
+  <line x1="705" y1="365" x2="1110" y2="365" stroke="#bcccdc" stroke-dasharray="5 5"/>
+  <text x="705" y="525" text-anchor="middle" font-family="Arial" font-size="13" fill="#486581">0</text>
+  <text x="806" y="525" text-anchor="middle" font-family="Arial" font-size="13" fill="#486581">5</text>
+  <text x="907" y="525" text-anchor="middle" font-family="Arial" font-size="13" fill="#486581">10</text>
+  <text x="1008" y="525" text-anchor="middle" font-family="Arial" font-size="13" fill="#486581">15</text>
+  <text x="1109" y="525" text-anchor="middle" font-family="Arial" font-size="13" fill="#486581">20</text>
+  <rect x="707" y="258" width="309" height="42" rx="8" fill="#7a7a7a"/>
+  <rect x="707" y="352" width="289" height="42" rx="8" fill="#176b78"/>
+  <rect x="707" y="446" width="284" height="42" rx="8" fill="#c8553d"/>
+  <text x="720" y="285" font-family="Arial" font-size="16" font-weight="700" fill="white">Training-fold mean — 15.32</text>
+  <text x="720" y="379" font-family="Arial" font-size="16" font-weight="700" fill="white">Basic ridge — 14.30</text>
+  <text x="720" y="473" font-family="Arial" font-size="16" font-weight="700" fill="white">Full ridge — 14.04</text>
+  <text x="640" y="570" font-family="Arial" font-size="13" fill="#627d98">Prediction is exploratory and not intended for individual use.</text>
+</svg>
